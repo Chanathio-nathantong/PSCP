@@ -1,4 +1,4 @@
-""" saeson """
+""" saesons """
 mon = float(input())
 da = float(input())
 if mon in (1, 2, 3):
